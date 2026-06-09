@@ -1,0 +1,96 @@
+# ==================== 编译产物 ====================
+# C/C++ 编译中间文件
+*.obj
+*.o
+*.pch
+*.pdb
+*.ilk
+*.exp
+*.sbr
+*.bsc
+*.idb
+
+# 静态库与动态库
+*.lib
+*.dll
+*.a
+*.so
+
+# 可执行文件 (编译生成)
+*.exe
+*.out
+*.app
+
+# CMake 构建目录
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+CMakeDoxyfile.in
+CMakeDoxygenDefaults.cmake
+build/
+build_msvc/
+out/
+
+# MSVC / Visual Studio
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.suo
+*.sln.docstates
+*.userosscache
+*.userprefs
+*.aps
+*.ncb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+Win32/
+x64/
+Debug/
+Release/
+ipch/
+
+# ==================== 运行时文件 ====================
+*.log
+*.lock
+*.tmp
+*.cache
+*.dat
+
+# 密钥文件 (本地预设，勿提交)
+unlock_keys.txt
+
+# ==================== 分发打包 ====================
+*.rar
+*.7z
+*.tar.gz
+*.zip
+dist*/
+packages/
+
+# ==================== 第三方库编译残留 ====================
+third_party/**/*.obj
+third_party/**/*.o
+third_party/**/*.lib
+third_party/**/*.exe
+third_party/**/*.dll
+third_party/**/Makefile
+
+# ==================== 操作系统杂项 ====================
+Thumbs.db
+.DS_Store
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==================== IDE / 编辑器 ====================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==================== 预编译第三方库（保留，构建必需） ====================
+!third_party/openssl-1.1.1w-msvc-static/lib/*.lib
+!third_party/openssl-1.1.1w-msvc-static/lib/*.pdb
+!third_party/openssl-1.1.1w-msvc-static/include/**
